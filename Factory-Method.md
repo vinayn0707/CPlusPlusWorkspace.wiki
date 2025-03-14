@@ -1,0 +1,1 @@
+https://medium.com/@antwang/factory-method-in-c-the-right-way-e8c5f015fe39
